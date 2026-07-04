@@ -132,6 +132,13 @@ sudo systemctl status amoeba-discord-bot
 The runtime mirror contains source only. Keep tokens in `/opt/amoeba-discord-bot/.env`
 on the Pi, not in Git.
 
+When publishing local changes that the Pi should receive, push both remotes:
+
+```bash
+git push origin main
+git push runtime main
+```
+
 ## Telegram Announcement Channel
 
 The Telegram channel is `Amoeba Farm Announcements`. It is announcement-only and
