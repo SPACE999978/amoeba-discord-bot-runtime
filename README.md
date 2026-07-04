@@ -104,7 +104,7 @@ First-time setup on the Pi:
 ```bash
 sudo apt-get update
 sudo apt-get install -y git nodejs npm
-sudo git clone https://github.com/SPACE999978/amoeba-discord-bot.git /opt/amoeba-discord-bot
+sudo git clone https://github.com/SPACE999978/amoeba-discord-bot-runtime.git /opt/amoeba-discord-bot
 sudo chown -R pi:pi /opt/amoeba-discord-bot
 cd /opt/amoeba-discord-bot
 cp .env.example .env
@@ -128,6 +128,9 @@ Useful service checks:
 sudo journalctl -u amoeba-discord-bot -n 80 --no-pager
 sudo systemctl status amoeba-discord-bot
 ```
+
+The runtime mirror contains source only. Keep tokens in `/opt/amoeba-discord-bot/.env`
+on the Pi, not in Git.
 
 ## Telegram Announcement Channel
 
