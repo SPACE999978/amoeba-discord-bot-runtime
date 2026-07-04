@@ -1,0 +1,25 @@
+{
+  "name": "amoeba-discord-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Moderation and utility Discord bot for Amoeba Farm.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "apply:server-design": "node scripts/apply-server-design.js",
+    "apply:onboarding-posts": "node scripts/apply-onboarding-posts.js",
+    "check:config": "node scripts/check-config.js",
+    "post:announcement": "node scripts/post-announcement.js",
+    "print:invite-url": "node scripts/print-invite-url.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0"
+  },
+  "overrides": {
+    "undici": "6.27.0"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,22 @@
+[Unit]
+Description=Amoeba Farm Discord Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+Group=pi
+WorkingDirectory=/opt/amoeba-discord-bot
+Environment=NODE_ENV=production
+EnvironmentFile=/opt/amoeba-discord-bot/.env
+ExecStart=/usr/bin/node src/index.js
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/amoeba-discord-bot/data
+
+[Install]
+WantedBy=multi-user.target
